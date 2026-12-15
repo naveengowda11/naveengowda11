@@ -1,83 +1,22 @@
-<!-- ================= HERO SECTION ================= --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0077B6,100:00D4FF&height=220&section=header&text=NAVEEN%20KUMAR&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20%26%20FULL%20STACK&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Software+Solutions;Exploring+Artificial+Intelligence;Full+Stack+%7C+Data+Science+%7C+AI%2FML;Turning+Ideas+Into+Real+World+Projects" /><br/><a href="https://github.com/naveengowda11">
-<img src="https://komarev.com/ghpvc/?username=naveengowda11&style=for-the-badge&color=0077B6&label=PROFILE+VIEWS"/>
-</a><a href="https://github.com/naveengowda11?tab=followers">
-<img src="https://img.shields.io/github/followers/naveengowda11?style=for-the-badge&color=6C63FF&label=FOLLOWERS"/>
-</a></div>---
+# NAVEEN · GitHub
 
-"01" — WHO AM I?
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/01-header-dark.svg"><img src="profile/cards/01-header-light.svg" width="1280" alt="NAVEEN — Full-stack developer building AI-powered systems and scalable applications" style="max-width:100%;height:auto"></picture>
 
-name: Naveen Kumar B
-role: Software Developer
-education: CSE - Data Science
-college: ATME College of Engineering
-interests:
-  - Software Engineering
-  - Artificial Intelligence
-  - Full Stack Development
-  - Data Science
-    
-currently_learning:
-  - Data Structures & Algorithms
-  - Machine Learning
-mindset: Learn → Build → Improve → Repeat
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/02-about-dark.svg"><img src="profile/cards/02-about-light.svg" width="1280" alt="Recent commits and learning milestones" style="max-width:100%;height:auto"></picture>
 
-I enjoy building practical software applications, exploring intelligent systems and solving problems through technology.
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/03-stack-dark.svg"><img src="profile/cards/03-stack-light.svg" width="1280" alt="Technology stack" style="max-width:100%;height:auto"></picture>
 
-My focus is on developing strong software engineering fundamentals while exploring the possibilities of AI.
+<table><tr><td width="49%"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/04-stats-dark.svg"><img src="profile/cards/04-stats-light.svg" width="630" alt="GitHub activity statistics" style="max-width:100%;height:auto"></picture></td><td width="49%"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/05-languages-dark.svg"><img src="profile/cards/05-languages-light.svg" width="630" alt="Programming language breakdown" style="max-width:100%;height:auto"></picture></td></tr></table>
 
-"02" — TECHNOLOGY ARSENAL
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/06-streak-dark.svg"><img src="profile/cards/06-streak-light.svg" width="1280" alt="Yearly contribution calendar and streaks" style="max-width:100%;height:auto"></picture>
 
-<div align="center">PROGRAMMING LANGUAGES
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/07-projects-heading-dark.svg"><img src="profile/cards/07-projects-heading-light.svg" width="1280" alt="Selected projects" style="max-width:100%;height:auto"></picture>
 
-<img src="https://skillicons.dev/icons?i=java,python,js,c&theme=dark"/>FRONTEND DEVELOPMENT
+<a href="https://github.com/naveengowda11/Nxture-EventOS"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/08-project-1-dark.svg"><img src="profile/cards/08-project-1-light.svg" width="630" alt="Nxture EventOS — A campus event platform with role-based access, registrations, payments, QR verification and analytics." style="max-width:49%;height:auto"></picture></a>
+<a href="https://github.com/naveengowda11/MaxY-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/08-project-2-dark.svg"><img src="profile/cards/08-project-2-light.svg" width="630" alt="MaxY-AI — A local-first personal voice assistant for desktop and Android with permission-gated actions." style="max-width:49%;height:auto"></picture></a>
+<a href="https://github.com/naveengowda11/Portfolio2"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/08-project-3-dark.svg"><img src="profile/cards/08-project-3-light.svg" width="630" alt="Portfolio2 — A responsive developer portfolio showcasing projects, skills and a polished dark and light interface." style="max-width:49%;height:auto"></picture></a>
+<a href="https://github.com/naveengowda11/RestQTrace-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/08-project-4-dark.svg"><img src="profile/cards/08-project-4-light.svg" width="630" alt="RestQTrace-AI — An AI-assisted REST API tracing and analysis project focused on practical debugging workflows." style="max-width:49%;height:auto"></picture></a>
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react&theme=dark"/>BACKEND & DATABASE
+<table><tr><td width="23%"><a href="https://github.com/naveengowda11"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/09-link-1-dark.svg"><img src="profile/cards/09-link-1-light.svg" width="290" alt="GitHub link" style="max-width:100%;height:auto"></picture></a></td><td width="23%"><a href="https://www.linkedin.com/in/naveen-kumar-b-n41s17p"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/09-link-2-dark.svg"><img src="profile/cards/09-link-2-light.svg" width="290" alt="LinkedIn link" style="max-width:100%;height:auto"></picture></a></td><td width="23%"><a href="https://www.instagram.com/YOUR_USERNAME/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/09-link-3-dark.svg"><img src="profile/cards/09-link-3-light.svg" width="290" alt="Instagram link" style="max-width:100%;height:auto"></picture></a></td><td width="23%"><a href="mailto:YOUR_EMAIL@example.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/09-link-4-dark.svg"><img src="profile/cards/09-link-4-light.svg" width="290" alt="Email link" style="max-width:100%;height:auto"></picture></a></td></tr></table>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,sqlite,mysql&theme=dark"/>DATA SCIENCE & TOOLS
-
-<img src="https://skillicons.dev/icons?i=tensorflow,git,github,vscode,linux&theme=dark"/></div>"03" — FEATURED PROJECTS
-
-<div align="center"><a href="https://github.com/naveengowda11/MaxY-AI">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=naveengowda11&repo=MaxY-AI&theme=tokyonight&hide_border=true"/>
-</a><a href="https://github.com/naveengowda11/Nxture-EventOS">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=naveengowda11&repo=Nxture-EventOS&theme=tokyonight&hide_border=true"/>
-</a><a href="https://github.com/naveengowda11/SkillForge">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=naveengowda11&repo=SkillForge&theme=tokyonight&hide_border=true"/>
-</a><a href="https://github.com/naveengowda11/RestQTrace-AI">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=naveengowda11&repo=RestQTrace-AI&theme=tokyonight&hide_border=true"/>
-</a></div>Project| What it does
-MaxY-AI| Personal AI voice assistant
-Nxture – EventOS| College event management ecosystem
-SkillForge| Adaptive learning platform
-RestQTrace-AI| AI-powered food quality analysis
-AURA| Personal health intelligence and early risk awareness
-ResumeRanker| Resume analysis application
-
-"04" — GITHUB ANALYTICS
-
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=naveengowda11&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveengowda11&layout=compact&theme=tokyonight&hide_border=true"/><br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=naveengowda11&theme=tokyonight&hide_border=true"/><br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=naveengowda11&theme=tokyo-night&hide_border=true&area=true" width="100%"/></div>"05" — BEYOND THE CODE
-
-- 🏆 Recognized at Prerana, a state-level hackathon, for AURA.
-- 🚀 Interested in building products that solve real-world problems.
-- 🧠 Constantly exploring new technologies and development approaches.
-- 🎯 Working towards becoming a strong Software Engineer.
-
-"06" — LET'S CONNECT
-
-<div align="center"><a href="https://linkedin.com/in/naveen-kumar-b-n41s17p">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a><a href="https://github.com/naveengowda11">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a><a href="https://github.com/naveengowda11?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-6C63FF?style=for-the-badge&logo=git&logoColor=white"/>
-</a><br/><br/>
-
-Open to learning, collaborating and building something meaningful.
-
-"CODE • CREATE • INNOVATE"
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0077B6,100:090979&height=120&section=footer"/></div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/10-footer-dark.svg"><img src="profile/cards/10-footer-light.svg" width="1280" alt="Git push complete — Everything up-to-date" style="max-width:100%;height:auto"></picture>
