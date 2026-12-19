@@ -55,7 +55,7 @@ A few projects that reflect what I enjoy building.
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/naveengowda11/RestQTrace-AI">RestQTrace-AI</a></strong><br/>
-      An AI-assisted food quality analysis project with a focus on practical traceability and insights.
+      An AI-assisted website which is helping to find people's in Flooded Areas project with a focus on practical traceability and insights.
     </td>
   </tr>
   <tr>
@@ -64,7 +64,7 @@ A few projects that reflect what I enjoy building.
       A resume analysis application that compares candidate resumes against a job description.
     </td>
     <td width="50%" valign="top">
-      <strong>AURA</strong><br/>
+      <strong><a href="https://github.com/naveengowda11/AURA">AURA</a></strong><br/>
       An AI-powered personal health intelligence concept exploring patterns and early risk awareness. Recognized at the Prerana state-level hackathon.
     </td>
   </tr>
