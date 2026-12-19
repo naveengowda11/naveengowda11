@@ -1,129 +1,123 @@
-<!--
-  NAVEEN KUMAR B — GitHub Profile
-  A minimal, project-first developer profile.
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0B1220,55:14233B,100:1B4965&text=NAVEEN%20KUMAR%20B&fontSize=42&fontColor=F4F7FB&fontAlignY=43&desc=SOFTWARE%20DEVELOPER%20%20%E2%80%A2%20%20DATA%20SCIENCE&descSize=13&descColor=A9C4D8&descAlignY=68" width="100%" alt="Naveen Kumar B — Software Developer and Data Science student"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/hero-dark.svg">
+  <img src="./profile/hero.svg" width="100%" alt="Naveen Kumar B — Software Developer and Data Science student">
+</picture>
 
 <br/>
 
-<a href="https://linkedin.com/in/naveen-kumar-b-n41s17p"><img src="https://img.shields.io/badge/LinkedIn-Connect-426B8A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://linkedin.com/in/naveen-kumar-b-n41s17p"><img src="https://img.shields.io/badge/LINKEDIN-Connect-A63D2F?style=flat-square&logo=linkedin&logoColor=F2EBDD" alt="LinkedIn"></a>
 &nbsp;
-<a href="https://github.com/naveengowda11?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-426B8A?style=flat-square&logo=github&logoColor=white" alt="Projects"/></a>
+<a href="https://github.com/naveengowda11?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-Projects-2B211B?style=flat-square&logo=github&logoColor=F2EBDD" alt="Explore projects"></a>
 &nbsp;
-<a href="https://github.com/naveengowda11"><img src="https://komarev.com/ghpvc/?username=naveengowda11&style=flat-square&color=426B8A&label=PROFILE+VIEWS" alt="Profile views"/></a>
+<a href="https://github.com/naveengowda11?tab=followers"><img src="https://img.shields.io/github/followers/naveengowda11?style=flat-square&label=FOLLOWERS&color=8A7767" alt="GitHub followers"></a>
 
 </div>
 
 <br/>
 
-## About
+<table>
+<tr>
+<td width="54%" valign="middle">
+
+## A little about me
 
 I'm **Naveen Kumar B**, a Computer Science and Engineering — Data Science student at **ATME College of Engineering**.
 
-I enjoy turning ideas into practical software: building full-stack applications, exploring AI-driven systems, and understanding how reliable software is designed from the ground up.
+I like building software that solves real problems. My interests sit around backend engineering, full-stack development and applied AI.
 
-My approach is simple: **learn deeply, build deliberately, and keep improving.**
+I believe good engineering is a mix of curiosity, fundamentals and the patience to keep improving.
 
-- **Focus:** Software engineering, backend development, full-stack applications and applied AI
-- **Currently strengthening:** Data structures & algorithms, Java and machine learning
-- **Interested in:** Building useful products, solving real problems and collaborating with curious people
+**Currently sharpening**
+- Java, problem solving and DSA
+- Backend and full-stack engineering
+- Machine learning fundamentals
+
+</td>
+<td width="46%" valign="middle">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/project-stack-dark.svg">
+  <img src="./profile/project-stack-light.svg" width="100%" alt="Animated preview of selected projects: MaxY-AI, Nxture EventOS, SkillForge and RestQTrace-AI">
+</picture>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## Selected work
 
-A few projects that reflect what I enjoy building.
+<div align="center">
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/naveengowda11/MaxY-AI">MaxY-AI</a></strong><br/>
-      A personal desktop and mobile assistant focused on local AI, practical automation and permission-aware actions.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/naveengowda11/Nxture-EventOS">Nxture — EventOS</a></strong><br/>
-      A college event management platform for organizing events, registrations and the participant experience.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/naveengowda11/SkillForge">SkillForge</a></strong><br/>
-      A learning platform built with a backend-first approach, authentication and AI-assisted learning features.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/naveengowda11/RestQTrace-AI">RestQTrace-AI</a></strong><br/>
-      An AI-assisted food quality analysis project with a focus on practical traceability and insights.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/naveengowda11/ResumeRanker_4117">Resume Ranker</a></strong><br/>
-      A resume analysis application that compares candidate resumes against a job description.
-    </td>
-    <td width="50%" valign="top">
-      <strong>AURA</strong><br/>
-      An AI-powered personal health intelligence concept exploring patterns and early risk awareness. Recognized at the Prerana state-level hackathon.
-    </td>
-  </tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/naveengowda11/MaxY-AI"><img src="./profile/maxy-ai.svg" width="100%" alt="MaxY-AI — local-first personal assistant"></a>
+</td>
+<td width="50%">
+<a href="https://github.com/naveengowda11/Nxture-EventOS"><img src="./profile/eventos.svg" width="100%" alt="Nxture EventOS — campus event platform"></a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/naveengowda11/SkillForge"><img src="./profile/skillforge.svg" width="100%" alt="SkillForge — learning platform"></a>
+</td>
+<td width="50%">
+<a href="https://github.com/naveengowda11/RestQTrace-AI"><img src="./profile/restqtrace.svg" width="100%" alt="RestQTrace AI — food quality analysis"></a>
+</td>
+</tr>
 </table>
 
+</div>
+
+<p align="center">
+<a href="https://github.com/naveengowda11/ResumeRanker_4117"><strong>Resume Ranker</strong></a> ·
+<a href="https://github.com/naveengowda11"><strong>More experiments on my profile</strong></a>
+</p>
+
 ---
 
-## Technologies
+## Tools I work with
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=java,python,js,c&theme=dark" alt="Java, Python, JavaScript and C"/>
-
-<br/><br/>
-
-**Frontend · Backend · Data**
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs,express,sqlite,mysql&theme=dark" alt="HTML, CSS, Bootstrap, React, Node.js, Express, SQLite and MySQL"/>
-
-<br/><br/>
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Git, GitHub, VS Code and Linux"/>
+<img src="https://skillicons.dev/icons?i=java,python,js,c,html,css,bootstrap,react,nodejs,express,sqlite,mysql,git,github,vscode&theme=dark" alt="Java, Python, JavaScript, C, HTML, CSS, Bootstrap, React, Node.js, Express, SQLite, MySQL, Git, GitHub and VS Code">
 
 </div>
 
 ---
 
-## GitHub activity
+## GitHub, lately
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=naveengowda11&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=0B1220&title_color=A9C4D8&text_color=D7E2EE&icon_color=76B7C5" alt="GitHub contribution statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=naveengowda11&show_icons=true&hide_title=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=gruvbox" alt="GitHub statistics">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveengowda11&layout=compact&hide_border=true&bg_color=0B1220&title_color=A9C4D8&text_color=D7E2EE" alt="Most used programming languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveengowda11&layout=compact&hide_border=true&theme=gruvbox" alt="Most used languages">
 
 </div>
 
 ---
 
-## A little beyond code
+## Outside the editor
 
-I like working on ideas that move beyond tutorials and into usable products. Hackathons, collaborative projects and experimenting with new technologies keep me curious.
-
-I'm always open to **meaningful collaboration, learning opportunities and building something useful.**
+- 🏅 Recognized at **Prerana**, a state-level hackathon, for the AURA health-intelligence concept.
+- 🧩 Interested in hackathons, product building and collaborative problem solving.
+- 🌱 Always learning, experimenting and improving one project at a time.
 
 <div align="center">
 
-<a href="https://linkedin.com/in/naveen-kumar-b-n41s17p"><strong>Connect on LinkedIn ↗</strong></a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://github.com/naveengowda11?tab=repositories"><strong>Explore my repositories ↗</strong></a>
+<br/>
+
+**Have an interesting idea or want to build something together?**
+
+<a href="https://linkedin.com/in/naveen-kumar-b-n41s17p"><img src="https://img.shields.io/badge/LET'S_CONNECT-A63D2F?style=for-the-badge&logo=linkedin&logoColor=F2EBDD" alt="Let's connect on LinkedIn"></a>
 
 <br/><br/>
 
-<sub>Build with intent. Keep exploring. Stay curious.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:0B1220,50:426B8A,100:76B7C5" width="100%" alt=""/>
+<sub><i>Build with intent. Stay curious.</i></sub>
 
 </div>
