@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<title id="t">Naveen Kumar B — Software Developer</title><desc id="d">Warm editorial portfolio banner with cream paper, deep brown typography and a vermilion accent.</desc>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#6C5848" stroke-opacity=".11" stroke-width="1"/></pattern><style>
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+.tile{animation:drift 7s ease-in-out infinite}.tile2{animation:drift 8s ease-in-out -2s infinite}.dot{animation:pulse 4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.tile,.tile2,.dot{animation:none}}
+</style></defs>
+<rect width="1200" height="340" rx="22" fill="#F2EBDD"/><rect width="1200" height="340" rx="22" fill="url(#grid)"/>
+<path d="M0 0H1200V12H0Z" fill="#A63D2F"/><path d="M0 328H1200V340H0Z" fill="#A63D2F"/>
+<g transform="translate(70 64)"><text x="0" y="0" fill="#A63D2F" font-family="monospace" font-size="15" letter-spacing="4">INDEPENDENT BUILDER / 01</text><text x="0" y="94" fill="#2B211B" font-family="Georgia,serif" font-size="68" font-weight="bold" letter-spacing="-2">Naveen Kumar B.</text><text x="2" y="140" fill="#59483D" font-family="Arial,sans-serif" font-size="22" letter-spacing="2">SOFTWARE DEVELOPER  ·  DATA SCIENCE</text><path d="M0 174H560" stroke="#A63D2F" stroke-width="2"/><text x="0" y="208" fill="#59483D" font-family="Arial,sans-serif" font-size="16">Building useful software at the intersection of systems and AI.</text></g>
+<g transform="translate(900 60)"><rect x="0" y="0" width="220" height="220" rx="18" fill="#E5D8C6" stroke="#2B211B" stroke-opacity=".22"/><g class="tile"><rect x="28" y="28" width="72" height="72" rx="8" fill="#A63D2F"/><rect x="116" y="28" width="76" height="34" rx="6" fill="#2B211B"/><rect x="116" y="72" width="76" height="28" rx="6" fill="#C7B49D"/><rect x="28" y="112" width="164" height="34" rx="6" fill="#C7B49D"/><rect x="28" y="158" width="72" height="34" rx="6" fill="#2B211B"/><rect x="116" y="158" width="76" height="34" rx="6" fill="#A63D2F"/></g><circle class="dot" cx="183" cy="182" r="5" fill="#F2EBDD"/></g>
+<text x="1120" y="310" text-anchor="end" fill="#8A7767" font-family="monospace" font-size="12" letter-spacing="2">MYSURU, INDIA  /  2026</text>
+</svg>
